@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>FileFlow</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+
+<div class="navbar">
+
+<div class="logo">FileFlow</div>
+
+<div>
+<a href="/">Home</a>
+<a href="/files">Files</a>
+</div>
+
+</div>
+
+
+
+<div class="container">
+
+<div class="card">
+
+<h1>Upload File</h1>
+
+<form action="/upload"
+method="post"
+enctype="multipart/form-data">
+
+<div class="drop-box">
+
+<input type="file"
+name="file">
+
+<p>Drag file here or click</p>
+
+</div>
+
+<button>Upload</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+</body>
+</html>

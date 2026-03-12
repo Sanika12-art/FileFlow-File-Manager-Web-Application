@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef1f5;
+    margin: 0;
+}
+
+/* Navbar */
+.navbar {
+    background: #222;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+}
+
+/* Main box */
+.container {
+    width: 450px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Button */
+button {
+    padding: 8px 15px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* File list */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 8px;
+    margin: 5px 0;
+    background: #f2f2f2;
+    border-radius: 5px;
+}
+
+/* links */
+a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: blue;
+}
+
+a:hover {
+    color: red;
+}
+
+.navbar {
+    background: black;
+    color: white;
+    padding: 10px;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 10px;
+}
+
+p {
+    color: green;
+    font-weight: bold;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FileFlow</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="navbar">
+
+    <div class="logo">
+        <i class="fa fa-folder"></i> FileFlow
+    </div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/files">Files</a>
+    </div>
+
+</div>
+
+
+<div class="hero">
+
+    <h1>Your File Manager</h1>
+
+    <p>Upload, store and manage your files easily</p>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+
+        <input type="file" name="file">
+
+        <button type="submit">
+            <i class="fa fa-upload"></i> Upload
+        </button>
+
+    </form>
+
+</div>
+
+
+<div class="footer">
+
+FileFlow Project | Flask Web App
+
+</div>
+
+</body>
+</html>

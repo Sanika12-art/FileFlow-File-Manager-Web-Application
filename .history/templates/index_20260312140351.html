@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FileFlow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+    <div class="logo">FileFlow</div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/files">Files</a>
+    </div>
+
+</div>
+
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+    <h1>Your File Manager</h1>
+
+    <p>
+        Upload, manage and download files easily using FileFlow web application.
+    </p>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+
+        <input type="file" name="file">
+
+        <button type="submit">Upload File</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

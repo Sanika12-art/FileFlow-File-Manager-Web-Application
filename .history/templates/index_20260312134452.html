@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FileFlow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+<h2>FileFlow - File Manager</h2>
+
+<form action="/upload" method="post" enctype="multipart/form-data">
+    <input type="file" name="file">
+    <button type="submit">Upload</button>
+</form>
+
+<h3>Uploaded Files</h3>
+
+<ul>
+    {% for file in files %}
+        <li>
+            {{ file }}
+            <a href="/download/{{ file }}">Download</a>
+            <a href="/delete/{{ file }}">Delete</a>
+        </li>
+    {% endfor %}
+</ul>
+
+</div>
+
+</body>
+</html>

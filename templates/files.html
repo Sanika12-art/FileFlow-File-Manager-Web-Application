@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Files</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+
+
+<div class="navbar">
+
+<div class="logo">FileFlow</div>
+
+<div>
+<a href="/">Home</a>
+<a href="/files">Files</a>
+</div>
+
+</div>
+
+
+
+<div class="container">
+
+<div class="card">
+
+<h1>Uploaded Files</h1>
+
+
+<a class="back"
+href="/">
+⬅ Back
+</a>
+
+
+<input
+type="text"
+id="search"
+placeholder="Search file"
+onkeyup="searchFile()">
+
+
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Size</th>
+<th>Action</th>
+</tr>
+
+
+{% for file, size in files %}
+
+<tr>
+
+<td>{{ file }}</td>
+
+<td>{{ size }}</td>
+
+<td>
+
+<a class="btn"
+href="/download/{{ file }}">
+Download
+</a>
+
+<a class="btn delete"
+href="/delete/{{ file }}">
+Delete
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+function searchFile(){
+
+let input =
+document.getElementById("search")
+.value.toLowerCase()
+
+let rows =
+document.querySelectorAll("table tr")
+
+rows.forEach((row,i)=>{
+
+if(i==0)return
+
+let text =
+row.innerText.toLowerCase()
+
+row.style.display =
+text.includes(input)?"":"none"
+
+})
+
+}
+
+</script>
+
+
+</body>
+</html>

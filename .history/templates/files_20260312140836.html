@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Files</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+
+<div class="navbar">
+
+    <div class="logo">
+        <i class="fa fa-folder"></i> FileFlow
+    </div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/files">Files</a>
+    </div>
+
+</div>
+
+
+
+<div class="hero small">
+
+<h1>Uploaded Files</h1>
+
+</div>
+
+
+
+<div class="content-box">
+
+
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <p class="msg">{{ messages[0] }}</p>
+  {% endif %}
+{% endwith %}
+
+
+
+<table>
+
+<tr>
+<th>Name</th>
+<th>Size</th>
+<th>Action</th>
+</tr>
+
+
+{% for file, size in files %}
+<tr>
+
+<td>
+<i class="fa fa-file"></i>
+{{ file }}
+</td>
+
+<td>{{ size }} bytes</td>
+
+<td>
+
+<a class="btn"
+href="/download/{{ file }}">
+<i class="fa fa-download"></i>
+</a>
+
+<a class="btn delete"
+href="/delete/{{ file }}">
+<i class="fa fa-trash"></i>
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+
+</div>
+
+
+<div class="footer">
+
+FileFlow Project | Flask + HTML + CSS
+
+</div>
+
+
+</body>
+</html>

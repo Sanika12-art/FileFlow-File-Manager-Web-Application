@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Files</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    FileFlow | <a href="/">Upload</a> | <a href="/files">Files</a>
+</div>
+
+<div class="container">
+
+<h2>Uploaded Files</h2>
+
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <p>{{ messages[0] }}</p>
+  {% endif %}
+{% endwith %}
+
+<ul>
+    {% for file, size in files %}
+        <li>
+            {{ file }} ({{ size }} bytes)
+            <a href="/download/{{ file }}">Download</a>
+            <a href="/delete/{{ file }}">Delete</a>
+        </li>
+    {% endfor %}
+</ul>
+
+</div>
+
+</body>
+</html>
