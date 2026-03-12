@@ -1,6 +1,6 @@
 # FileFlow – File Manager Web Application
 
-FileFlow is a Flask-based web application that allows users to upload, download, search, and delete files through a simple web interface.
+FileFlow is a Flask-based web application that allows users to upload, download, search, and delete files using a simple web interface.
 
 ## Features
 
@@ -8,8 +8,8 @@ FileFlow is a Flask-based web application that allows users to upload, download,
 - Download files
 - Delete files
 - Search files
-- File size in KB / MB
 - Drag & drop upload UI
+- File size in KB / MB
 - Responsive design
 
 ## Tech Stack
@@ -23,8 +23,17 @@ FileFlow is a Flask-based web application that allows users to upload, download,
 - Git
 - GitHub
 
-## How to run
+## Run Project
 
-```bash
 pip install flask
+
 python app.py
+
+Open browser:
+
+http://127.0.0.1:5000
+
+
+## Author
+
+Sanika Patil
